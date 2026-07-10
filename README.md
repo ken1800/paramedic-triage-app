@@ -1,7 +1,7 @@
 # Paramedic Triage Intake App
 
 A resilient, offline-first mobile app for logging emergency patient triage records in the field.
-Built with **React Native (Expo, managed) + TypeScript** as a technical assessment.
+Built with **React Native (Expo, managed) + TypeScript**.
 
 The core requirement this app is built around: **a paramedic must never lose a record because
 the network dropped.** Submissions are written to disk first, always, and a background-aware

@@ -7,6 +7,8 @@ The core requirement this app is built around: **a paramedic must never lose a r
 the network dropped.** Submissions are written to disk first, always, and a background-aware
 sync engine drains the queue automatically the instant connectivity returns.
 
+https://github.com/user-attachments/assets/28096c28-cd0b-4765-aac3-ed12fbf92510
+
 ---
 
 ## Quick start
